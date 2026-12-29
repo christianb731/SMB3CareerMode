@@ -21,10 +21,10 @@ Set it with the **Pace** button in the pause menu. Each career remembers its own
 |---|---|---|
 | **Watch All** | Everything at normal speed | You field |
 | **Fast** | Six times the speed | You field. Normal speed returns when the ball is hit fair, with slow motion if it comes to you: longest for hard ground balls, short for high flies. Foul balls you can't catch stay fast |
-| **My Plays** (not for pitchers) | Skipped behind the "Skipping" screen | You field every ball hit to you, and every throw to you from an infielder that can put a runner out, shown from the pitch on at normal speed. Everything else is skipped |
+| **My Plays** (not for pitchers) | Skipped behind the "Skipping" screen | You field every ball hit to you, and every throw to you from an infielder that can put a runner out, shown from the pitch on, with the same slow motion as in Fast when the ball comes to you. Everything else is skipped |
 | **At-Bats Only** (for pitchers, **Skip to Me**) | Skipped behind a steady "Skipping" screen with the score and the inning | The CPU fields for you, and those plays earn no points. Pitchers still pitch and field their own innings |
 
-The "Skipping" screen follows the game: the score, the inning, the outs, the runners, who bats against whom, how the last at-bat went and the latest scoring plays. When your turn comes, the game waits until you press **A** (**Enter** on the keyboard).
+The "Skipping" screen follows the game: the score, the inning, the outs, the runners, who bats against whom, how the last at-bat went and the latest scoring plays. The game's menu music plays meanwhile. When your turn comes, the game waits until you press **A** (**Enter** on the keyboard).
 
 **On base with nothing to do?** In Fast, My Plays and At-Bats Only, click the **right stick** (**Tab** on the keyboard) to skip to your next appearance: your next at-bat, or a ball to field if your pace gives you those. The CPU runs for you until then, and never steals.
 

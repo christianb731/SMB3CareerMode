@@ -7,9 +7,18 @@ An early test version of Career Mode. It has been played for many hours on one L
 - **Back up your save.** Close the game and copy this folder somewhere safe:
   - Windows: `%LOCALAPPDATA%\Metalhead\Super Mega Baseball 3`
   - Linux: `steamapps/compatdata/988910/pfx/drive_c/users/steamuser/AppData/Local/Metalhead/Super Mega Baseball 3` in your Steam folder
-- **The game has no online play while the mod is installed.** The mod refuses every connection of the game's that would leave your computer, and tells the game that Steam isn't logged on. Remove the mod to play online. Still **put Steam in Offline Mode** for this alpha: the mod's own block hasn't been tried with Steam online yet. Steam itself, a separate program, still handles achievements and cloud saves.
+- **The game has no online play while the mod is installed.** The mod refuses every connection of the game's that would leave your computer, and tells the game that Steam isn't logged on. Remove the mod to play online. We tried this with Steam online: the game showed "Offline", its online menus were switched off, and the mod refused each connection. In whole games played that way, we saw no connection leave the computer. That was on one Linux computer, so **putting Steam in Offline Mode** is still the safest choice. Steam itself, a separate program, still handles achievements and cloud saves.
 - **It is unofficial.** It has nothing to do with Metalhead or EA, and they haven't approved it. EA's User Agreement doesn't allow changes to its games without permission, so you use the mod at your own risk.
 - It works with one version of the game only: Steam build 7929432. With any other, it only keeps the game offline.
+
+## New in 0.30
+
+- **Menu music while skipping.** The game's own menu song plays behind the "Skipping" screen and goes on where it stopped the next time.
+- **Skipping is faster:** about a fifth more game per second on the computer we test on.
+- **My Plays** slows down like Fast when a ball comes to your player, ground balls too.
+- **Careers can't be opened by mistake from the Franchise list.** Such a league reads "In Career Mode" there, and can't be opened, edited or deleted.
+- **More skill points:** 20 for hitting for the cycle, 5 for moving up on a passed ball or a wild pitch. We haven't seen these two paid out in a game yet.
+- "Click the right stick to skip to your next turn" should no longer stay on the screen after a game.
 
 ## What to try
 
