@@ -1,0 +1,38 @@
+# Alpha notes
+
+An early test version of Career Mode. It has been played for many hours on one Linux computer, and never on Windows. Expect mistakes, and help find them.
+
+## Before you start
+
+- **Back up your save.** Close the game and copy this folder somewhere safe:
+  - Windows: `%LOCALAPPDATA%\Metalhead\Super Mega Baseball 3`
+  - Linux: `steamapps/compatdata/988910/pfx/drive_c/users/steamuser/AppData/Local/Metalhead/Super Mega Baseball 3` in your Steam folder
+- **The game has no online play while the mod is installed.** The mod refuses every connection of the game's that would leave your computer, and tells the game that Steam isn't logged on. Remove the mod to play online. Still **put Steam in Offline Mode** for this alpha: the mod's own block hasn't been tried with Steam online yet. Steam itself, a separate program, still handles achievements and cloud saves.
+- **It is unofficial.** It has nothing to do with Metalhead or EA, and they haven't approved it. EA's User Agreement doesn't allow changes to its games without permission, so you use the mod at your own risk.
+- It works with one version of the game only: Steam build 7929432. With any other, it only keeps the game offline.
+
+## What to try
+
+- A new career: drafted, or with a team you pick.
+- The paces, above all **My Plays**. Does a play shown to you feel natural?
+- Fielding: your player waits for your stick, and the camera stays on them. Do you like both?
+- A whole season, with some games played and some simulated, then the contract offers and the next season.
+
+## Known problems
+
+- **My Plays:** now and then a throw goes to someone else when the play is shown to you, because the other fielders decide again. Throws from the outfield aren't shown, except to a catcher.
+- **The camera on your fielder:** the ball may be out of the picture for about the first second, mostly for outfielders. The career's options have the game's own camera.
+- **Relievers and closers** are hardly tested. You may not be told whether you'll be used in a game.
+- **Prices and points** are first guesses: traits, ratings and salaries may change.
+- Four of SMB4's traits are missing: Dive Wizard, Bad Ball Hitter, Bunter and Metal Head. So are its bad traits.
+- Once in many starts the game has stopped at the Metalhead logo. Close it and start it again.
+- Not tested: a career catcher in My Plays, leagues with nine-inning games over a full season, and other screens than 16:9 and 16:10.
+
+## Reporting a problem
+
+Write down what you did, what you expected and what happened, with a picture if it helps. Add these files from the folder `smb3career` in the game's folder:
+
+- `loader.log` is the last session, `loader-1.log` the one before it, up to `loader-4.log`. If the game crashed, send the log **before** starting it again, or pick the right one by the date in its first line.
+- `careers.txt` holds your careers' settings and points.
+
+The logs hold what happened in the game, with the names of players and teams. They also list the server names the game tried to reach. They don't hold your name, your Steam account or your files. If you named a player after yourself, that name is in there.
