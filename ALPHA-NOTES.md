@@ -11,6 +11,15 @@ An early test version of Career Mode. It has been played for many hours on one L
 - **It is unofficial.** It has nothing to do with Metalhead or EA, and they haven't approved it. EA's User Agreement doesn't allow changes to its games without permission, so you use the mod at your own risk.
 - It works with one version of the game only: Steam build 7929432. With any other, it only keeps the game offline.
 
+## New in 0.31
+
+- **Your team's pitchers get their rest.** They never recovered, because your team plays all its games in full while the others mostly play quick simulations. Now they start each game as rested as the other team's. That is only part of why your team can give up many runs; see the known problems.
+- **Offers for your second position.** Choose one when you create your player, or later in the S. POS column of the roster table. After the season, one to three teams may want you there.
+- **Lists instead of paging:** positions, traits, options, the player card and the contract offers, all on one screen each.
+- **Your career by season:** "Seasons and statistics" on the player card opens the game's own table, with batting average and OPS for each season.
+- **A "Skipping" screen that fills the screen,** with larger letters and up to ten scoring plays.
+- **In gold:** your player's place, name and numbers when they are among the best three after a game.
+
 ## New in 0.30
 
 - **Menu music while skipping.** The game's own menu song plays behind the "Skipping" screen and goes on where it stopped the next time.
@@ -29,11 +38,14 @@ An early test version of Career Mode. It has been played for many hours on one L
 
 ## Known problems
 
+- **Your team can still give up too many runs.** In our test games its pitchers threw more balls and walked more batters than equally good pitchers of the other teams. We don't know why yet. It is the first thing we work on for 0.32.
+- **Fielding:** when a ball goes to another fielder, the game may take over your player for a moment.
 - **My Plays:** now and then a throw goes to someone else when the play is shown to you, because the other fielders decide again. Throws from the outfield aren't shown, except to a catcher.
 - **The camera on your fielder:** the ball may be out of the picture for about the first second, mostly for outfielders. The career's options have the game's own camera.
 - **Relievers and closers** are hardly tested. You may not be told whether you'll be used in a game.
 - **Prices and points** are first guesses: traits, ratings and salaries may change.
 - Four of SMB4's traits are missing: Dive Wizard, Bad Ball Hitter, Bunter and Metal Head. So are its bad traits.
+- The game keeps only about ten franchises and careers at a time. "Too many active franchises!" means that one has to be deleted first.
 - Once in many starts the game has stopped at the Metalhead logo. Close it and start it again.
 - Not tested: a career catcher in My Plays, leagues with nine-inning games over a full season, and other screens than 16:9 and 16:10.
 
