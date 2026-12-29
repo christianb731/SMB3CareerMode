@@ -7,7 +7,7 @@ Choose **Career Mode** on the play menu. Each league can hold one career; **Copy
 ## In a game
 
 - You control only your player. The CPU plays everyone else and makes every substitution.
-- In the field, your player does what you tell him. When a ball is hit to him he waits for your stick: he doesn't run, dive or jump by himself. On other plays he does what he should, such as covering a base, until you push the stick; leave it alone for a second and he goes back to that. Team-mates always play their own balls. If you'd like the game's help back, turn on **Help in the field** in the career's options.
+- In the field, your player does what you tell him. When a ball is hit to him he waits for your stick: he doesn't run, dive or jump by himself. On other plays he does what he should, such as covering a base, until you push the stick. From then on he is yours until the play is over. Team-mates always play their own balls. If you'd like the game's help back, turn on **Help in the field** in the career's options.
 - While a ball is in play the camera stays on your fielder and pulls back far enough to show the ball. The options can switch it back to the game's own camera, which follows the ball.
 - Skill points show up as you earn them, with the reason. A hit pays once, when the play is over; a home run pays at once. A ball you hit that strikes the pitcher pays a little extra.
 - On base you steal only when you say so. The one exception is a full count with two outs, when forced runners go with the pitch, as in real baseball.

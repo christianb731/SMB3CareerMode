@@ -11,9 +11,18 @@ An early test version of Career Mode. It has been played for many hours on one L
 - **It is unofficial.** It has nothing to do with Metalhead or EA, and they haven't approved it. EA's User Agreement doesn't allow changes to its games without permission, so you use the mod at your own risk.
 - It works with one version of the game only: Steam build 7929432. With any other, it only keeps the game offline.
 
+## New in 0.32
+
+- **Fewer cheap runs against your team.** We found two causes. In My Plays, your player stood holding throws from the outfield while the game was skipped, and runners scored. The CPU now plays your player until a ball is yours. Also, hurt team-mates kept playing, because your team plays all its games in full; now they start each game about as fit as the other team's players. Your team's pitchers were never worse than others.
+- **Your fielder stays yours.** Once you push the stick, or once the ball was yours, the game doesn't take your player back until the play is over.
+- **The scoring plays stay on the list** when you leave a game and resume it later.
+- **Your first position changes only with a contract.** It can't be changed in the roster table any more; the second position can.
+- **For relievers and closers:** the game says that you wait in the bullpen, when you're called in, and when you weren't needed. We haven't seen these messages in a game yet.
+- **Skipping is faster again:** about a quarter more game per second on the computer we test on.
+
 ## New in 0.31
 
-- **Your team's pitchers get their rest.** They never recovered, because your team plays all its games in full while the others mostly play quick simulations. Now they start each game as rested as the other team's. That is only part of why your team can give up many runs; see the known problems.
+- **Your team's pitchers get their rest.** They never recovered, because your team plays all its games in full while the others mostly play quick simulations. Now they start each game as rested as the other team's. That was only part of why your team could give up many runs.
 - **Offers for your second position.** Choose one when you create your player, or later in the S. POS column of the roster table. After the season, one to three teams may want you there.
 - **Lists instead of paging:** positions, traits, options, the player card and the contract offers, all on one screen each.
 - **Your career by season:** "Seasons and statistics" on the player card opens the game's own table, with batting average and OPS for each season.
@@ -38,11 +47,10 @@ An early test version of Career Mode. It has been played for many hours on one L
 
 ## Known problems
 
-- **Your team can still give up too many runs.** In our test games its pitchers threw more balls and walked more batters than equally good pitchers of the other teams. We don't know why yet. It is the first thing we work on for 0.32.
-- **Fielding:** when a ball goes to another fielder, the game may take over your player for a moment.
+- **Runs against your team:** two causes are fixed in 0.32, but we haven't played enough whole games to show that both teams now allow about as many. Tell us if your team still gets beaten badly most of the time.
 - **My Plays:** now and then a throw goes to someone else when the play is shown to you, because the other fielders decide again. Throws from the outfield aren't shown, except to a catcher.
 - **The camera on your fielder:** the ball may be out of the picture for about the first second, mostly for outfielders. The career's options have the game's own camera.
-- **Relievers and closers** are hardly tested. You may not be told whether you'll be used in a game.
+- **Relievers and closers** are hardly tested.
 - **Prices and points** are first guesses: traits, ratings and salaries may change.
 - Four of SMB4's traits are missing: Dive Wizard, Bad Ball Hitter, Bunter and Metal Head. So are its bad traits.
 - The game keeps only about ten franchises and careers at a time. "Too many active franchises!" means that one has to be deleted first.
