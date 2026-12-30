@@ -11,6 +11,13 @@ An early test version of Career Mode. It has been played for many hours on one L
 - **It is unofficial.** It has nothing to do with Metalhead or EA, and they haven't approved it. EA's User Agreement doesn't allow changes to its games without permission, so you use the mod at your own risk.
 - It works with one version of the game only: Steam build 7929432. With any other, it only keeps the game offline.
 
+## New in 0.33.1
+
+**Fixed**
+
+- **The trait list couldn't be moved in 0.33.0:** each step went back to the trait you had, so no other trait could be chosen. Now you move freely, A takes a trait, and B or moving away keeps the one you had.
+- **Moving to a new team still swapped players in 0.33.0.** The player whose place you take was meant to become a free agent, but the game has no free agents ready at the moment the new season starts, so the two players still changed teams. Now your old team signs its free agent as soon as there is one. Seen in a game: the replaced pitcher became a free agent, your old team signed one, and every team stayed within its budget.
+
 ## New in 0.33
 
 **New**
@@ -38,8 +45,8 @@ An early test version of Career Mode. It has been played for many hours on one L
 - **The end of a game was abrupt.** The celebration rushed by, because fast-forwarding went on after the last out; it now stops as soon as the game has a winner.
 - **My Plays showed plays that weren't yours:** a catcher got every toss after a strikeout or walk, and an infielder the same toss with a runner on. A play shown to you was also lost when the pitcher first threw to a base; now it goes on.
 - **A great catch in a play that was taken back** could still be paid afterwards.
-- **The trait list gave you a trait you only moved past.** It is now yours, and paid for, only when you press A on it; leaving the list another way keeps the trait you had (not yet seen in a game).
-- **Moving to a new team broke your old team's budget.** The player whose place you took moved to your old team, with their salary, in exchange for you. Your old team could go far over its budget, and the next winter it could only offer you the smallest contract. Now that player becomes a free agent. Your old team signs the best free agent for your old position that it can afford, or another one if none fits its budget. Only when there is no free agent for that position at all do the two players still change teams. Checked on copies of a save; not yet seen in a game.
+- **The trait list gave you a trait you only moved past.** It is now yours, and paid for, only when you press A on it; B or moving away keeps the trait you had.
+- **Moving to a new team broke your old team's budget.** The player whose place you took moved to your old team, with their salary, in exchange for you. Your old team could go far over its budget, and the next winter it could only offer you the smallest contract. Now that player becomes a free agent. Your old team signs the best free agent for your old position that it can afford, or another one if none fits its budget. Only when there is no free agent for that position at all do the two players still change teams.
 
 ## New in 0.32
 
