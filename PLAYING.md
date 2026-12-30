@@ -8,7 +8,7 @@ Choose **Career Mode** on the play menu. Each league can hold one career; **Copy
 
 - You control only your player. The CPU plays everyone else and makes every substitution.
 - In the field, your player does what you tell him. When a ball is hit to him he waits for your stick: he doesn't run, dive or jump by himself. On other plays he does what he should, such as covering a base, until you push the stick. From then on he is yours until the play is over. Team-mates always play their own balls. If you'd like the game's help back, turn on **Help in the field** in the career's options.
-- While a ball is in play the camera stays on your fielder and pulls back far enough to show the ball. The options can switch it back to the game's own camera, which follows the ball.
+- While a ball is in play the camera stays on your fielder and pulls back far enough to show the ball. The options can switch it back to the game's own camera, which follows the ball. When the ball is outside the picture, an arrow beside your fielder points to it: white for a ball on the ground, yellow for one in the air. The options can switch it off.
 - Skill points show up as you earn them, with the reason. A hit pays once, when the play is over; a home run pays at once. A ball you hit that strikes the pitcher pays a little extra.
 - On base you steal only when you say so. The one exception is a full count with two outs, when forced runners go with the pitch, as in real baseball.
 - You can order a throw while the ball is still on its way to you, for example at second base in a double play.
@@ -20,7 +20,7 @@ Set it with the **Pace** button in the pause menu. Each career remembers its own
 | Pace | Between your turns | In the field |
 |---|---|---|
 | **Watch All** | Everything at normal speed | You field |
-| **Fast** | Six times the speed | You field. Normal speed returns when the ball is hit fair, with slow motion if it comes to you: longest for hard ground balls, short for high flies. Foul balls you can't catch stay fast |
+| **Fast** | Six times the speed | You field. Normal speed returns when the ball is hit fair, with slow motion if it comes to you: longest for hard ground balls, short for high flies. It ends when you order a throw. Foul balls you can't catch stay fast |
 | **My Plays** (not for pitchers) | Skipped behind the "Skipping" screen | You field every ball hit to you, and every throw to you from an infielder that can put a runner out, shown from the pitch on, with the same slow motion as in Fast when the ball comes to you. Everything else is skipped |
 | **At-Bats Only** (for pitchers, **Skip to Me**) | Skipped behind a steady "Skipping" screen with the score and the inning | The CPU fields for you, and those plays earn no points. Pitchers still pitch and field their own innings |
 

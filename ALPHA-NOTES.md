@@ -11,6 +11,36 @@ An early test version of Career Mode. It has been played for many hours on one L
 - **It is unofficial.** It has nothing to do with Metalhead or EA, and they haven't approved it. EA's User Agreement doesn't allow changes to its games without permission, so you use the mod at your own risk.
 - It works with one version of the game only: Steam build 7929432. With any other, it only keeps the game offline.
 
+## New in 0.33
+
+**New**
+
+- **An arrow to the ball.** While the ball is outside the picture, a little see-through arrow beside your fielder points to it. For a ball in the air it points where the ball will come down. The career's options can switch it off.
+- **5 skill points for a great catch:** a ball caught for an out with a dive, slide or jump.
+- **The hub's last pop-ups are lists,** as in 0.31 (not yet seen in a game).
+- **For testing, a Debug row on the player card** gives you skill points or money.
+
+**Fixed**
+
+- **Your fielder was taken from you after you threw.** The game no longer takes your player back until the play is over.
+- **Your team made no lineup changes,** so hurt and tired players kept playing, and it signed no free agents during the season. Now its manager does both, as for the other teams. You always play. 0.32's healing of hurt team-mates, which only covered this up, is gone.
+- **Your Ego counted against the batters behind you** when you were on base (not yet seen in a game).
+- **Tutorials in a career:** the franchise tutorial came up at the start, and the game's lessons for first-time players interrupted games about things you weren't doing. Neither shows in Career Mode any more.
+- **"View Career" showed the player who had your place before** instead of your new player.
+- **Starting skill points lost their price** if you saved a new player before spending them: they then cost 5 a step. They now keep creation prices until you spend them. A fielder starts with 75 again, a pitcher with 60. Careers that already exist keep what they have (not yet seen in a game).
+- **The slow motion also slowed the throw meter.** It now ends as soon as you order a throw, and it is milder: half speed for at most 1.6 s, instead of about a third for up to 2.3 s.
+- **The skip music could go on into your at-bats.**
+- **The skip screen:**
+  - On fast computers it went away in the middle of a play, the play could be seen, and then it was wound back. The game now goes on behind the screen, and skipping is held to 2,400 game steps a second. Only a fast computer can show that it's gone.
+  - It went away for each skill point message and came back. Now it stays, and the points are shown when it goes (not yet seen in a game).
+  - After a message, the next pitch could come before it was back.
+  - Its first picture could come up to 2 s late.
+- **The end of a game was abrupt.** The celebration rushed by, because fast-forwarding went on after the last out; it now stops as soon as the game has a winner.
+- **My Plays showed plays that weren't yours:** a catcher got every toss after a strikeout or walk, and an infielder the same toss with a runner on. A play shown to you was also lost when the pitcher first threw to a base; now it goes on.
+- **A great catch in a play that was taken back** could still be paid afterwards.
+- **The trait list gave you a trait you only moved past.** It is now yours, and paid for, only when you press A on it; leaving the list another way keeps the trait you had (not yet seen in a game).
+- **Moving to a new team broke your old team's budget.** The player whose place you took moved to your old team, with their salary, in exchange for you. Your old team could go far over its budget, and the next winter it could only offer you the smallest contract. Now that player becomes a free agent. Your old team signs the best free agent for your old position that it can afford, or another one if none fits its budget. Only when there is no free agent for that position at all do the two players still change teams. Checked on copies of a save; not yet seen in a game.
+
 ## New in 0.32
 
 - **Fewer cheap runs against your team.** We found two causes. In My Plays, your player stood holding throws from the outfield while the game was skipped, and runners scored. The CPU now plays your player until a ball is yours. Also, hurt team-mates kept playing, because your team plays all its games in full; now they start each game about as fit as the other team's players. Your team's pitchers were never worse than others.
@@ -49,10 +79,11 @@ An early test version of Career Mode. It has been played for many hours on one L
 
 - **Runs against your team:** two causes are fixed in 0.32, but we haven't played enough whole games to show that both teams now allow about as many. Tell us if your team still gets beaten badly most of the time.
 - **My Plays:** now and then a throw goes to someone else when the play is shown to you, because the other fielders decide again. Throws from the outfield aren't shown, except to a catcher.
-- **The camera on your fielder:** the ball may be out of the picture for about the first second, mostly for outfielders. The career's options have the game's own camera.
+- **The camera on your fielder:** the ball may be out of the picture for about the first second, mostly for outfielders; the arrow then points to it. The career's options have the game's own camera.
 - **Relievers and closers** are hardly tested.
 - **Prices and points** are first guesses: traits, ratings and salaries may change.
 - Four of SMB4's traits are missing: Dive Wizard, Bad Ball Hitter, Bunter and Metal Head. So are its bad traits.
+- **The deciding play of a game is still skipped** when it happens behind the skip screen, so the result can come suddenly. Showing it again crashed the game in our test, so that is left out of 0.33.
 - The game keeps only about ten franchises and careers at a time. "Too many active franchises!" means that one has to be deleted first.
 - Once in many starts the game has stopped at the Metalhead logo. Close it and start it again.
 - Not tested: a career catcher in My Plays, leagues with nine-inning games over a full season, and other screens than 16:9 and 16:10.
