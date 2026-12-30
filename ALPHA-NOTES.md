@@ -11,6 +11,25 @@ An early test version of Career Mode. It has been played for many hours on one L
 - **It is unofficial.** It has nothing to do with Metalhead or EA, and they haven't approved it. EA's User Agreement doesn't allow changes to its games without permission, so you use the mod at your own risk.
 - It works with one version of the game only: Steam build 7929432. With any other, it only keeps the game offline.
 
+## New in 0.34
+
+Kept up to date while 0.34 is built, with every change: what is new and what was fixed. **0.34 has everything in 0.33 and 0.33.1 too: all their new things and fixes, listed under "New in 0.33.1" and "New in 0.33" below.** "Not yet seen in a game" marks what was only tested outside the game.
+
+**New**
+
+- **SMB4's traits as a mod of its own** (`smb3mods/traits.dll`, in the same download as Career Mode for now; delete that file to play without them). It adds four more good traits (Dive Wizard, Bad Ball Hitter, Bunter, Metal Head) and SMB4's 15 bad ones. Other players can gain and lose them through the game's own development, at the same rate as SMB3's. Your player never gets a bad one. It works without Career Mode too. As its own file it has only been seen starting together with Career Mode; the traits themselves were tested in games while they were part of Career Mode.
+- **A camera behind your fielder:** "Behind your player" in the career's options looks in over your shoulder, so the bases and the batter are ahead. The right stick moves it: left and right swing it round your player, up pulls it back, down brings it in (the stick is not yet seen in a game).
+- **A ring on the grass where a fly ball comes down.** A better fielder sees it sooner and more clearly. The career's options can switch it off.
+- **Manager's goals:** one or two for each game, shown when you first bat or pitch, with bonus skill points if you meet them.
+- **A recap after each game** in the career hub: the score, your line and the points you earned. One press of A closes it.
+
+**Fixed since the first 0.34 test build**
+
+- **The camera behind a shortstop didn't show second base.** It now starts a little farther back and higher behind infielders, and keeps second base in the picture until you have the ball (not yet seen in a game).
+- **The camera behind your fielder switched to the view behind the pitcher for each pitch.** It now stays behind your fielder during the pitch too, except for a pitcher or catcher.
+- **The recap appeared for a split second and vanished,** and came back only at the next button press. It now stays.
+- **The fixes made to 0.33 meanwhile** are in too: the skip screen staying up through skill point messages, the arrow pointing where a ball in the air comes down, fast-forwarding stopping at the end of a game, starting skill points keeping their price, the trait list, the Debug row, and the player you replace becoming a free agent (each listed under 0.33).
+
 ## New in 0.33.1
 
 **Fixed**
@@ -89,7 +108,7 @@ An early test version of Career Mode. It has been played for many hours on one L
 - **The camera on your fielder:** the ball may be out of the picture for about the first second, mostly for outfielders; the arrow then points to it. The career's options have the game's own camera.
 - **Relievers and closers** are hardly tested.
 - **Prices and points** are first guesses: traits, ratings and salaries may change.
-- Four of SMB4's traits are missing: Dive Wizard, Bad Ball Hitter, Bunter and Metal Head. So are its bad traits.
+- Four of SMB4's traits are still missing from the traits mod: Sign Stealer and the three Two Way traits.
 - **The deciding play of a game is still skipped** when it happens behind the skip screen, so the result can come suddenly. Showing it again crashed the game in our test, so that is left out of 0.33.
 - The game keeps only about ten franchises and careers at a time. "Too many active franchises!" means that one has to be deleted first.
 - Once in many starts the game has stopped at the Metalhead logo. Close it and start it again.

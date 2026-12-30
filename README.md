@@ -14,7 +14,7 @@ An unofficial **Career Mode** for Super Mega Baseball 3 on Steam. Create one pla
 
 1. Download the zip from this repository's **Releases** page and read [ALPHA-NOTES.md](ALPHA-NOTES.md).
 2. Close the game and back up your save. The notes say where it is.
-3. Copy `dinput8.dll` from the zip into the game's folder, next to `supermegabaseball.exe`. (In Steam: right-click the game, Manage, Browse local files.)
+3. Copy `dinput8.dll` and the `smb3mods` folder from the zip into the game's folder, next to `supermegabaseball.exe`. (In Steam: right-click the game, Manage, Browse local files.)
 4. On Linux, set the game's launch option to `WINEDLLOVERRIDES="dinput8=n,b" %command%`
 5. Put Steam in Offline Mode and start the game. **Career Mode** is on the play menu.
 
@@ -22,7 +22,7 @@ An unofficial **Career Mode** for Super Mega Baseball 3 on Steam. Create one pla
 
 ## Uninstall
 
-Close the game, delete `dinput8.dll` and, on Linux, clear the launch option. The folder `smb3career` next to it holds your careers' settings and the logs. Your leagues stay in the save as ordinary franchises.
+Close the game, delete `dinput8.dll` and the `smb3mods` folder and, on Linux, clear the launch option. The folder `smb3career` next to it holds your careers' settings and the logs. Your leagues stay in the save as ordinary franchises.
 
 ## Report a problem
 
