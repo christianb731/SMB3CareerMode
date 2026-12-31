@@ -11,6 +11,42 @@ An early test version of Career Mode. It has been played for many hours on one L
 - **It is unofficial.** It has nothing to do with Metalhead or EA, and they haven't approved it. EA's User Agreement doesn't allow changes to its games without permission, so you use the mod at your own risk.
 - It works with one version of the game only: Steam build 7929432. With any other, it only keeps the game offline.
 
+## New in 0.35
+
+A release of fixes and polish. **0.35 has everything in 0.34 too.** "Not yet seen in a game" marks what was only tested outside the game.
+
+**New**
+
+- **The manager's goals are on the "Press A" card,** in a strip above the button with what each one pays, and stay there before each turn; one already met says DONE. They were only a message at the top of the screen, easy to miss. The button itself is bigger and yellow with the controller's A on it, and it pulses gently while it waits for you. Seen in a game: the goals on the card, and the button pulsing.
+- **"Press A when you're ready" before your plays in the field too.** With My Plays, when the game goes back to show you a ball coming your way, it now waits behind a "YOUR PLAY" card until you press A, as it already did before your at-bats. Seen in a tester's games: 25 times, each let go with A.
+
+- **Our screens look like the game's.** The "Press A" cards, the skipping screen, the lists (career card, options, creation, offers, traits) and the skip hint had flat boxes in single colours. They now have the game's style: each button and bar in two tones, lighter above and darker below, soft shadows under raised parts, thin light edges, and sweeps of light across the background. Seen in a game on the career card and the game recap.
+
+**Fixed**
+
+- **Your team's lineup never changed before the games you play.** Tired and hurt team-mates stayed in (a catcher in the red played on) and the batting order stayed as it was; the computer chose a new lineup only for simulated games, because the game skips any team a human plays on. Now it chooses before every new game you play, as for the other teams, and you still start at your position. The batting order is the computer's too. Seen in a game: a team-mate at 9% fitness went to the bench.
+- **A crash 30 seconds into a game, before the first pitch.** A report the mod writes when nothing happens for a while asked the game about the ball, and before the first pitch there is none. Seen in test games: the report came without a crash.
+- **Before the pitch the view behind you could sit behind second base without you in it** (seen on steals, after covering second and after fouls). The view began where the last play's view ended and never moved. It now starts behind you at your spot. Seen in test plays: 5 of 5.
+- **The manager's goals were missing from the first "Press A" card on My Plays**, when your first at-bat came only seconds into the game. They are picked for the card now. Seen in a test game.
+- **The double play at second when you steer your shortstop there.** A team-mate fielding a ground ball only threw to a fielder the game had sent to the base itself, never to one you moved with the stick, so running over late meant no throw. Now, while you steer your player toward a base and the game reckons you get there first, the team-mate counts you as the one to throw to. Seen in test plays: 3 throws to second in 6, none before. **But in a later test (31 December) the team-mate threw to first in 3 of 3 tries, so this isn't shown to work yet.**
+- **Leave the stick alone and the game runs your fielder to cover a base.** Since 0.32 the mod kept your fielder yours whenever a team-mate had the ball, even untouched, so the game never sent you to cover second and the double play went to first every time. Now your fielder is yours once you move the stick in that play, or once the ball has been yours (so a throw you make still leaves you in control). Seen in test plays: 2 throws to a covering shortstop in 6, none in 8 before.
+- **The camera behind a shortstop was turned too far to the left,** to keep second base in the picture. It faces in at the ball again, still from the wider distance of 0.34; the right stick turns it towards second base. Not yet seen in a game.
+- **The end of a game no longer comes out of nowhere.** When a game you skip is decided behind the "Skipping" screen, the mod goes back to that pitch and shows the last play at the game's own speed, then the win or loss. Seen in ten whole games without a crash. If the replayed play turns out differently, the game goes on and the play that really ends it is shown the same way.
+- **The camera behind a fielder stayed on after the last out,** and the game's end was shown from where the fielder stood, once looking into a dugout roof. It goes back to the game's own cameras as soon as the game is won. Not yet seen in a game.
+- **After a play where you ran to cover a base, the view for the next pitch could sit behind that base without you in it.** If your fielder's place reads far from where your position stands, the view uses the usual spot. Not yet seen in a game.
+- **The view behind you before the pitch could face the wrong way,** toward where the last throw went (seen as a turn to second base after a play was shown again). Until the pitch is on its way it now faces home plate. Not yet seen in a game.
+- **On a steal or a pickoff you could run out of the picture.** Without a hit, the view kept to your usual spot while you covered second. From the pitch until the play is over it now stays behind you wherever you go and follows the ball. Not yet seen in a game.
+- **After a foul ball the game's own pitching camera came back for a few seconds.** The view behind you stays. Not yet seen in a game.
+- **A new career player showed the salary of the player they replaced** (a tester saw $10.1M for a rookie paid $1.6M) until the career was loaded again, and the team's payroll counted it too. The mod already put the right salary in the save; it now also corrects what the game holds while you play, at the latest after your first game. Not yet seen in a game.
+- **A tired pitcher could be left in to the end of an inning.** When the computer manager changed pitchers by a double switch that would also have taken you out of the field, the mod blocked the whole change, the new pitcher with it. It tried again before each batter, and the worn-out pitcher kept pitching (a tester lost 1-15 that way). Now the new pitcher still comes in and you stay where you are. Not yet seen in a game.
+- **Your team signed free agents who play your position,** like a shortstop on a 10 million contract behind a career shortstop. The mod hides you from the list of players your team may release, and that made your position look empty to the computer. Your team no longer signs anyone whose first position is yours, during the season or between seasons. A career pitcher's team still signs pitchers. Not yet seen in a game.
+
+**Known problems**
+
+- **Team-mates on base can be doubled off on a pop-up or a line drive while you bat:** nothing tells them to go back, and your own baserunning presses don't reach them. The cause is found; the fix (real computer baserunning for them) is planned for 0.36.
+- **Your team screen shows the old lineup** although the manager changes it at the start of each game. Planned for 0.36.
+- **Steering your shortstop to second for a double play** still doesn't make the team-mate throw there (see above).
+
 ## New in 0.34
 
 Kept up to date while 0.34 is built, with every change: what is new and what was fixed. **0.34 has everything in 0.33 and 0.33.1 too: all their new things and fixes, listed under "New in 0.33.1" and "New in 0.33" below.** "Not yet seen in a game" marks what was only tested outside the game.
