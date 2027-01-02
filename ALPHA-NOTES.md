@@ -11,6 +11,12 @@ An early test version of Career Mode. It has been played for many hours on one L
 - **It is unofficial.** It has nothing to do with Metalhead or EA, and they haven't approved it. EA's User Agreement doesn't allow changes to its games without permission, so you use the mod at your own risk.
 - It works with one version of the game only: Steam build 7929432. With any other, it only keeps the game offline.
 
+## New in 0.36.1
+
+**Fixed**
+
+- **After a foul ball the batting view still stayed wrong** in 0.36.0 (the user's game, 1 January 2027). The fix in 0.36.0 never ran while you batted: the mod noticed a foul only when it was speeding the game up, and your at-bats run at normal speed. It now notices every foul, keeps the baserunning view from being drawn over the batting view while you walk back to the plate, and puts the batting view back whenever anything has moved it until the next pitch, also after a long foul fly, which the game calls as it lands and moves straight on to the next pitch. The same fault kept the view before the pitch on your fielder from staying through a foul at normal speed. Seen in a test game: the view went back after a foul, and the user found it worked.
+
 ## New in 0.36
 
 **0.36 has everything in 0.35 too.** "Not yet seen in a game" marks what was only tested outside the game.
