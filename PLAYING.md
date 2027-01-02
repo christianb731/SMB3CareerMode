@@ -48,6 +48,9 @@ You leave a game early in two cases only: a bad injury during the game, or as a 
 - **Seasons** (on the card) opens the game's own career table for your player: a row for every season with your team and your numbers, the total, and the playoffs.
 - Your team's pitchers start every game as rested as the other team's. Your team plays all its games in full, which uses up more pitchers than the quick simulations the other teams mostly play.
 - Simulated games count for your statistics, but plays you didn't make earn no points. Career milestones count both.
+- **Sim to Next Start:** a starting pitcher who doesn't start the next game finds it on the hub's menu, in the place of Economy. It simulates up to your next start in one go and stops there, or at the end of the regular season.
+- **In the field before the pitch,** push the stick and your fielder is yours from then on, through the pitch and the play. Leave it alone and the game places him for each pitch; once the ball is in play he only moves when you move him.
+- **Baserunning camera:** with "Your player" or "Behind your player" chosen, the view goes behind you as soon as you hit the ball and stays with you while you are on base, between pitches too.
 
 ## Between seasons
 
@@ -60,5 +63,5 @@ You leave a game early in two cases only: a bad injury during the game, or as a 
 
 - One game build only (7929432); offline only. While the mod is installed the game can't go online: it refuses the game's own connections and keeps crash reports on your computer.
 - One career per league.
-- A fielder always starts at their own position, and nobody is ever benched.
+- You always start at your own position. The manager rests tired and hurt team-mates, as on the other teams.
 - Installed by copying one file (see INSTALL.txt in the package).

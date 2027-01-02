@@ -11,6 +11,48 @@ An early test version of Career Mode. It has been played for many hours on one L
 - **It is unofficial.** It has nothing to do with Metalhead or EA, and they haven't approved it. EA's User Agreement doesn't allow changes to its games without permission, so you use the mod at your own risk.
 - It works with one version of the game only: Steam build 7929432. With any other, it only keeps the game offline.
 
+## New in 0.36
+
+**0.36 has everything in 0.35 too.** "Not yet seen in a game" marks what was only tested outside the game.
+
+**New**
+
+- **Camera checks in development builds.** Each camera the mod places is judged every play against your player and the ball (too fast a turn, a jump, the player out of the picture or too small, a behind view that isn't behind), and a trace is written for drawing what the camera saw. Not in the player build.
+- **A new player's second position is one position.** The groups (Infield, Outfield, 1B/OF, IF/OF) are gone from the list: they mean little for one player you play yourself. A career that has one keeps it. Not yet seen in a game.
+- **Skill points for a complete game:** +5 when your pitcher pitches the whole game, +10 in all for a complete-game shutout. Paid as the game ends, and shown in the recap. Not yet seen in a game.
+- **A pitcher's points come once the play is over, added up**, as a batter's do. A strikeout is one message of +2 (it came as "+1 STRIKEOUT" and then "+1 OUT"), and a double play your pitcher induces is worth +3 in all, one more than its two outs. Not yet seen in a game.
+- **The camera on your fielder zooms out less on a pop-up.** It used to rise and back off until the ball was at the top of the picture and your fielder small at the bottom. With the arrow to the ball and the ring where it comes down switched on (as they are by default), the ball may now leave the picture at the top and the arrow points to it; your fielder stays big. With either switched off it keeps the ball in the picture as before. Not yet seen in a game.
+- **A baserunning camera.** With "Your player" or "Behind your player" chosen in the career's options, the view goes behind your runner as soon as you hit the ball, facing the base you run to, and keeps the ball in the picture while it fits; the arrow points to it when it doesn't. It ends when the ball is dead. Not yet seen in a game.
+- **Sim to Next Start.** For a starting pitcher who doesn't start the next game, the career hub's menu has "Sim to Next Start" (in the place of Economy). It simulates up to your next start in one go, like the schedule's own Simulate: the other teams' games and your team's games without you, on one simulation screen, answering the hub's question and pressing Skip All and Proceed for you (pressing them yourself is fine). It stops at your start, or at the end of the regular season, and never starts the playoffs. A on the hub or B stops it early.
+- **Move your fielder before the pitch.** In the field, push the stick before the pitch and your fielder is yours from then on, also during the pitch: walk them where you want them, let go to stand. With "Behind your player" the view is behind them from before the pitch and carries on through the hit without a jump. If you don't touch the stick, the game places them as before.
+- **The skipping screen gives the batter's place in the order:** "At bat: 1. B. Macaroni". Seen in a test game.
+
+**Fixed**
+
+- **A fielder's card over the batter's card after the skipping screen.** When a play was wound back for you to field, the game picked your fielder before the pitch and showed his card (mojo, fitness, speed, fielding, arm) in the bottom left, over the new batter's card. Your fielder is now picked at the hit, or as soon as you push the stick. Not yet seen in a game.
+- **Your fielder is back in his place for the next pitch.** Since the game stopped running your fielder, he stayed wherever the last play had taken him, as near second base after a walk, pitch after pitch, leaving a gap. The game now walks him back to his place while the pitcher holds the ball, as long as you haven't moved him yourself since the last dead ball. From the pitch on he stays yours alone. Not yet seen in a game.
+- **A game's result never changes any more at its end.** When the game was decided behind the skip screen, the mod wound the last play back to show it, and the replay could come out differently: in a test game, a won final out became an error and a loss. Now nothing is wound back once the game is decided: the game goes on behind the skip screen for half a second after the final out or run, then the screen goes.
+- **On base, the camera follows you as you lead off** instead of staying centred on the bag. The game keeps your runner's place on the base while he leads off and draws him off it; the camera now follows where he is drawn. Seen in a test game: centred on the player.
+- **Team-mates no longer follow your baserunning buttons.** While you bat or run, your advance and return presses moved every runner, which led to double and triple plays. Now they move only your player; team-mates run as the computer runs them.
+- **Baserunning camera:** on the whole time you are on base, also between pitches, from behind you facing the ball, and it turns smoothly instead of jerking.
+- **The game never takes over your fielder.** Without a push of the stick it used to run your fielder by himself: to cover a base on a ball that wasn't yours, and for the first moment of the play even on a ball hit to you. Your fielder now only moves when you move him. Found in a test game; not yet checked in the game.
+- **After a foul ball the batting view could stay wrong for the rest of the at-bat** (found in test games of this version, not in 0.35): the baserunning camera that comes on at contact left its last picture on screen, because the batting camera doesn't place itself again after a foul. The batting view is now put back as soon as the ball is called foul; not yet seen in a game. A first try of this crashed the game at the first foul of the next game (found in a test, never released); fixed, and checked with two games in a row.
+- **No jump into the baserunning camera at the hit:** it now starts exactly where the batting view is and eases into its own place over 0.9 s. A first try still jumped in the game (the ease was used up in its first frame); fixed, and the user found it "a lot better" in a test game.
+- **Baserunning camera after your hit:** it no longer starts facing sideways. It used to look towards third base whichever way the ball went, and a ball to the right side stayed out of the picture for about a second. It now starts facing out to second base, where it takes in nearly all of fair ground, and turns to the ball. Checked in test plays; not yet in the game.
+- **"Your player" starts before the pitch and no longer flies in after the hit.** The view is on your fielder from before the pitch, and it carries on through the play without the jump back to the far view. Before the pitch the pitcher and batter are behind the camera, so use "Behind your player" if you want to see them. Seen in test games.
+- **The view before the pitch is on your fielder, not on where the position usually stands.** It used to look at the usual spot when the game had placed your fielder elsewhere, and then slid across after the hit. It also keeps up with your fielder during the windup. Seen in test games.
+- **Baserunning camera:** when you are put out, it stays on you until the play is over instead of the game's camera swooping away. Smoother turns and zoom (no more stutter at their speed limits).
+- **"Behind your player" no longer switches to the view from home plate** when the ball gets past your fielder. The view now swings round behind them so the ball stays ahead. It comes in closer while it swings and never moves fast. It also zooms more gently when they get the ball. Seen in test games.
+- **Your team screen shows the manager's lineup** once the manager has changed it at the start of a game. The save was already right; the screen showed one of the game's own copies in memory, which kept the old lineup until you opened the career again. The mod now changes those copies too. Not yet seen in a game.
+- **Slow motion went on through a dive and the getting up.** It now ends as your fielder dives, jumps or slides for the ball, whether you pressed the button or the game did it for you, as it already did at a throw. Not yet seen in a game.
+- **The skipping screen's scoring list said "1 run without a hit"** for a run on a fielder's choice. It now names the batter and the play, as for hits: "Top 5: J. Smith, fielder's choice, 1 run, 5-2"; also for a sacrifice fly, a sacrifice bunt, a batter who reached on an error and other outs. Runs on a wild pitch, a passed ball or a steal still read "without a hit". Not yet seen in a game.
+- **A tiring career pitcher was kept in late in a game** although the game's manager wanted to take them out (a tester's starter gave up two runs in the 9th at 74% tired). From the 7th inning on, the game's manager now decides too; before that the mod's own rule keeps a start from being cut short. Not yet seen in a game.
+
+**Known problems**
+
+- **Steering your shortstop to second for a double play** doesn't yet make the team-mate throw there.
+- The rest are under "Known problems" at the end.
+
 ## New in 0.35
 
 A release of fixes and polish. **0.35 has everything in 0.34 too.** "Not yet seen in a game" marks what was only tested outside the game.
